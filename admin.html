@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="voter.css">
+</head>
+<body class="register-bg">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2 class="logo">FarmVote</h2>
+    <ul>
+      <li><a href="vote.html">Home</a></li>
+      <li><a href="#">Admin</a></li>
+    </ul>
+  </nav>
+
+  <!-- ADMIN CARD -->
+  <div class="card-container">
+    <div class="register-card admin-card">
+      <h1>Admin Dashboard</h1>
+
+      <!-- STATS -->
+      <div class="stats">
+        <p><strong>Total Farmers:</strong> <span id="totalFarmers">0</span></p>
+        <p><strong>Candidate A Votes:</strong> <span id="votesA">0</span></p>
+        <p><strong>Candidate B Votes:</strong> <span id="votesB">0</span></p>
+        <p><strong>Winner:</strong> <span id="winner">---</span></p>
+      </div>
+<button onclick="resetVotes()">Reset All Votes</button>
+<button onclick="resetSystem()" style="background:red;">Reset Entire System</button>
+      <!-- FARMERS TABLE -->
+      <h3>Registered Farmers</h3>
+
+      <table>
+        <thead>
+  <tr>
+    <th>Name</th>
+    <th>Farm</th>
+    <th>Gender</th>
+    <th>Age</th>
+    <th>Community</th>
+    <th>Voted</th>
+    <th>Action</th>
+  </tr>
+</thead>
+        <tbody id="farmersTable"></tbody>
+      </table>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

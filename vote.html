@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vote</title>
+  <link rel="stylesheet" href="voter.css">
+</head>
+<body class="register-bg">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2 class="logo">FarmVote</h2>
+    <ul>
+      <li><a href="voters.html">Home</a></li>
+      <li><a href="#">Vote</a></li>
+    </ul>
+  </nav>
+
+  <!-- VOTING CARD -->
+  <div class="card-container">
+    <div class="register-card">
+      <h1>Cast Your Vote</h1>
+
+      <!-- VERIFY FARMER -->
+      <input type="text" id="voterId" placeholder="Enter Farmer ID">
+      <button onclick="verifyFarmer()">Verify</button>
+
+      <!-- CANDIDATES -->
+      <div id="voteSection" style="display:none; margin-top:20px;">
+        <h3>Select Candidate</h3>
+
+        <button onclick="castVote('Candidate A')">Candidate A</button>
+        <button onclick="castVote('Candidate B')">Candidate B</button>
+      </div>
+
+      <p id="voteMessage"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
