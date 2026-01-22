@@ -1,0 +1,70 @@
+html{
+            scroll-behavior: smooth;
+        }
+        
+        section{
+            width: 100%;
+        }
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            box-shadow: 5px 10px 30px rgba(0,0,0,0.3);
+            position: fixed;
+            left:0;
+            top:0;
+            width: 100%;
+            z-index: 1;
+            background-color: #04274d ;
+        }
+        nav ul{
+            display: flex;
+            list-style: none;
+        }
+        nav ul li a{
+            font-family: Arial, Helvetica, sans-serif;
+            height: 40px;
+            line-height: 43px;
+            margin:3px;
+            padding: 0px 15px;
+            font-size: 0.8em;
+            text-transform: uppercase;
+            color: white;
+            font-weight: 500;
+            text-decoration: none;
+            letter-spacing: 2px ;
+            display: flex;
+        }
+        
+        
+        
+        
+        
+
+        .toggle-btn {display: none;}
+        @media screen and (max-width:1024px) {
+            body{
+                margin-left:0;
+                width:100%;
+            }
+           nav{
+            opacity: 0.8;
+
+        
+
+        }
+.toggle-btn{justify-self: right;}
+.toggle-btn-visible {display: block;}
+.toggle-target-hidden {display: none;}
+.toggle-target-expanded {display: block;}
+    }
+        span{
+            color: white;
+            font-size: 30px;
+            cursor: pointer;
+            margin-left: 0;
+            transition: color 0.3s;
+        }
+
+
+

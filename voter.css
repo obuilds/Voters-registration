@@ -3,33 +3,95 @@
   padding: 0;
   box-sizing: border-box;
   font-family: Arial, sans-serif;
+  width:100%;
 }
 
-/* NAVBAR */
-.navbar {
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  width: 100%;
+}
+
+nav {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   align-items: center;
-  padding: 15px 40px;
-  background: green;
+  box-shadow: 5px 10px 30px rgba(0, 0, 0, 0.3);
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  z-index: 1;
+  background-color: green;
 }
 
-.logo {
-  color: white;
-}
-
-.navbar ul {
+nav ul {
+  display: flex;
   list-style: none;
+}
+
+nav ul li a {
+  font-family: Arial, Helvetica, sans-serif;
+  height: 40px;
+  line-height: 43px;
+  margin: 3px;
+  padding: 0px 15px;
+  font-size: 0.8em;
+  text-transform: uppercase;
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  letter-spacing: 2px;
   display: flex;
 }
-
-.navbar ul li {
-  margin-left: 20px;
+.logo{
+  color: white;
 }
 
-.navbar ul li a {
+.toggle-btn {
+  display: none;
+}
+
+@media screen and (max-width:1024px) {
+  body {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  nav {
+    opacity: 0.8;
+    width: 100%;
+
+
+
+  }
+
+  .toggle-btn {
+   justify-content: right;
+  }
+
+  .toggle-btn-visible {
+    display: block;
+  }
+
+  .toggle-target-hidden {
+    display: none;
+  }
+
+  .toggle-target-expanded {
+    display: block;
+  }
+}
+
+.toggle-btn {
   color: white;
-  text-decoration: none;
+  font-size: 30px;
+  cursor: pointer;
+  margin-left: 0;
+  transition: color 0.3s;
 }
 
 /* HERO SECTION */
@@ -130,6 +192,7 @@ footer {
   justify-content: center;
   align-items: center;
   padding: 40px;
+  margin-top: 40px;
 }
 
 .register-card {
@@ -184,13 +247,31 @@ footer {
   padding: 15px;
   border-radius: 8px;
 }
-
+.log-btn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 230px;
+  margin-right: 10px;
+  text-decoration: none;
+  background: white;
+  color: green;
+  border: 2px solid green;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
 /* TABLE */
+.table-wrapper{
+  width:100%;
+  overflow-x: auto;
+}
 table {
   width: 100%;
   border-collapse: collapse;
   font-size: 14px;
 }
+
 
 table th,
 table td {
