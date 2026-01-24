@@ -45,7 +45,22 @@
           <option>Widowed</option>
         </select>
 
-        <input type="file" id="photo" accept="image/*" required>
+        <label class="upload-label">Passport Photo</label>
+        
+        <div class="upload-box" id="uploadBox">
+          <div class="upload-content" id="uploadContent">
+            <div class="upload-icon">☁️</div>
+            <p>Click here to select a file to upload</p>
+          </div>
+        
+          <img id="imagePreview" />
+        </div>
+        
+        <small class="upload-hint">
+          Upload a passport-sized photo of yourself (10MB max size)
+        </small>
+        
+        <input type="file" id="voterImage" accept="image/*" capture hidden required />
 
         <button type="submit">Register Farmer</button>
       </form>

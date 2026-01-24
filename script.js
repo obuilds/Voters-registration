@@ -66,7 +66,7 @@ if (registerForm) {
       age,
       gender,
       maritalStatus,
-      photo: photoInput.files[0]?.name || "",
+      image: capturedImage,
       hasVoted: false
     };
 
@@ -151,6 +151,10 @@ if (farmersTable) {
     let row = document.createElement("tr");
 
       row.innerHTML = `
+     <td>
+     <img src="${farmer.image}"
+     style="width:50px;height:50px;border-radius:50%;object-fit:cover;">
+     </td> 
   <td>${farmer.name}</td>
   <td>${farmer.farmName}</td>
   <td>${farmer.gender}</td>
@@ -227,5 +231,37 @@ if (adminLoginForm) {
     } else {
       message.innerText = "Invalid admin credentials!";
     }
+  });
+}
+// Image Upload Logic for Voter Registration
+let capturedImage = "";
+
+const uploadBox = document.getElementById("uploadBox");
+const voterImageInput = document.getElementById("voterImage");
+const imagePreview = document.getElementById("imagePreview");
+const uploadContent = document.getElementById("uploadContent");
+
+if (uploadBox && voterImageInput) {
+  uploadBox.addEventListener("click", () => {
+    voterImageInput.click();
+  });
+
+  voterImageInput.addEventListener("change", () => {
+    const file = voterImageInput.files[0];
+    if (!file) return;
+
+    if (file.size > 10 * 1024 * 1024) {
+      alert("Image must not exceed 10MB");
+      return;
+    }
+
+    const reader = new FileReader();
+    reader.onload = () => {
+      capturedImage = reader.result;
+      imagePreview.src = capturedImage;
+      imagePreview.style.display = "block";
+      uploadContent.style.display = "none";
+    };
+    reader.readAsDataURL(file);
   });
 }
