@@ -20,7 +20,7 @@ if (window.location.pathname.includes("admin.html")) {
   let isAdmin = localStorage.getItem("adminLoggedIn");
 
   if (!isAdmin) {
-    window.location.href = "admin-login.html";
+    window.location.href = "admin_login.html";
   }
 }
 /* ================================
@@ -153,7 +153,7 @@ if (farmersTable) {
       row.innerHTML = `
      <td>
      <img src="${farmer.image}"
-     style="width:50px;height:50px;border-radius:50%;object-fit:cover;">
+     style="width:70px;height:70px;border-radius:50%;object-fit:cover;">
      </td> 
   <td>${farmer.name}</td>
   <td>${farmer.farmName}</td>
